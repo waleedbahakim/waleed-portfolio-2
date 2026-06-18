@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a0a0c" />
+    <title>Waleed Bahakim — Full-Stack Developer</title>
+    <meta
+      name="description"
+      content="Waleed Bahakim — a full-stack developer (MERN + GenAI) who turns ideas into live, working products. React & Next.js up front, Node and MongoDB behind, AI woven through."
+    />
+    <meta name="author" content="Waleed Bahakim" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Waleed Bahakim — Full-Stack Developer" />
+    <meta
+      property="og:description"
+      content="A full-stack developer (MERN + GenAI) who turns ideas into live, working products."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Waleed Bahakim — Full-Stack Developer" />
+    <meta
+      name="twitter:description"
+      content="A full-stack developer (MERN + GenAI) who turns ideas into live, working products."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- set theme before paint to avoid a flash of the wrong background -->
+    <script>
+      try {
+        var t = localStorage.getItem("theme");
+        if (t !== "light" && t !== "dark") {
+          t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        }
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
