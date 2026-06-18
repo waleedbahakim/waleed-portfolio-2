@@ -308,7 +308,7 @@ export default function Portfolio() {
         <div className="aurora" aria-hidden />
         <div className="hero-inner">
           <div className="hero-eyebrow anim-up" style={{ animationDelay: ".05s" }}>
-            <span className="pill"><span className="ping" /> Open to work — Remote or Onsite</span>
+            <span className="pill"><span className="ping" /> Open to work — Remote / Onsite / Freelance</span>
           </div>
 
           <h1 className="hero-title">
@@ -364,14 +364,13 @@ export default function Portfolio() {
               whole stack, but I care most about the details users feel: speed, clarity, and things that just work.
             </p>
             <p>
-              I'm based in Aurangabad, India, and open to remote or onsite roles across the UAE and the wider GCC —
-              and open to the right opportunity anywhere.
+              I'm based in Aurangabad, India, and open to remote, onsite, and freelance work.
             </p>
             <div className="about-meta">
               <div><span className="k">Focus</span><span className="v">Full-stack · MERN · GenAI</span></div>
               <div><span className="k">Location</span><span className="v">India · UAE / GCC</span></div>
               <div><span className="k">Languages</span><span className="v">English · Hindi · Urdu</span></div>
-              <div><span className="k">Status</span><span className="v">Open — Remote / Onsite</span></div>
+              <div><span className="k">Status</span><span className="v">Remote / Onsite / Freelance</span></div>
             </div>
           </Reveal>
 
@@ -380,7 +379,7 @@ export default function Portfolio() {
               <span className="portrait-mono">WB</span>
               <img
                 className="portrait-img"
-                src="/photo.jpg"
+                src="/photo.png"
                 alt="Waleed Bahakim"
                 loading="lazy"
                 onError={(e) => { e.currentTarget.style.display = "none"; }}
@@ -490,8 +489,7 @@ export default function Portfolio() {
             Let's build something<br /><span className="accent">that ships</span>.
           </h2>
           <p className="contact-sub">
-            Open to full-stack roles and freelance — remote or onsite, across the UAE and the wider GCC,
-            and open to the right opportunity anywhere. The fastest way to reach me:
+            Open to full-stack roles and freelance — remote / onsite. The fastest way to reach me:
           </p>
 
           <div className="contact-actions">
@@ -669,7 +667,7 @@ const CSS = `
   display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; position:relative; overflow:hidden; }
 .portrait-mono{ font-family:var(--disp); font-weight:800; font-size:clamp(56px,9vw,90px); color:rgba(255,255,255,.07); letter-spacing:-.03em; }
 .pf[data-theme="light"] .portrait-mono{ color:rgba(0,0,0,.07); }
-.portrait-img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.portrait-img{ position:absolute; inset:0; width:100%; height:100%; object-fit:contain; object-position:center bottom; }
 .stats{ margin-top:16px; display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--line2); border:1px solid var(--line2); border-radius:12px; overflow:hidden; }
 .stat{ background:var(--bg); padding:18px; }
 .stat-n{ display:block; font-family:var(--disp); font-weight:700; font-size:30px; color:var(--acc); letter-spacing:-.02em; }
